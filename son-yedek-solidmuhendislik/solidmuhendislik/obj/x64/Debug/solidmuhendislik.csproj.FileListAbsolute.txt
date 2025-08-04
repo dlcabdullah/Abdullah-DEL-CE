@@ -1,0 +1,12 @@
+C:\Users\Abdullah\source\repos\solidmuhendislik\solidmuhendislik\bin\x64\Debug\solidmuhendislik.exe.config
+C:\Users\Abdullah\source\repos\solidmuhendislik\solidmuhendislik\bin\x64\Debug\solidmuhendislik.exe
+C:\Users\Abdullah\source\repos\solidmuhendislik\solidmuhendislik\bin\x64\Debug\solidmuhendislik.pdb
+C:\Users\Abdullah\source\repos\solidmuhendislik\solidmuhendislik\obj\x64\Debug\solidmuhendislik.yoneticigiris.resources
+C:\Users\Abdullah\source\repos\solidmuhendislik\solidmuhendislik\obj\x64\Debug\solidmuhendislik.Properties.Resources.resources
+C:\Users\Abdullah\source\repos\solidmuhendislik\solidmuhendislik\obj\x64\Debug\solidmuhendislik.csproj.GenerateResource.cache
+C:\Users\Abdullah\source\repos\solidmuhendislik\solidmuhendislik\obj\x64\Debug\solidmuhendislik.csproj.CoreCompileInputs.cache
+C:\Users\Abdullah\source\repos\solidmuhendislik\solidmuhendislik\obj\x64\Debug\solidmuhendislik.exe
+C:\Users\Abdullah\source\repos\solidmuhendislik\solidmuhendislik\obj\x64\Debug\solidmuhendislik.pdb
+C:\Users\Abdullah\source\repos\solidmuhendislik\solidmuhendislik\obj\x64\Debug\solidmuhendislik.sifre_degis.resources
+C:\Users\Abdullah\source\repos\solidmuhendislik\solidmuhendislik\obj\x64\Debug\solidmuhendislik.Anafrm.resources
+C:\Users\Abdullah\source\repos\solidmuhendislik\solidmuhendislik\obj\x64\Debug\solidmuhendislik.csprojAssemblyReference.cache

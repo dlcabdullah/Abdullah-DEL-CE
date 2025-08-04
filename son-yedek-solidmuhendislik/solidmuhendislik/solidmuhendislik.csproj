@@ -1,0 +1,417 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{F18CBE1B-8B59-455B-A59A-1B86039C932A}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>solidmuhendislik</RootNamespace>
+    <AssemblyName>solidmuhendislik</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x86'">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>bin\x86\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <DebugType>full</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <LangVersion>7.3</LangVersion>
+    <ErrorReport>prompt</ErrorReport>
+    <Prefer32Bit>true</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x86'">
+    <OutputPath>bin\x86\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <Optimize>true</Optimize>
+    <DebugType>pdbonly</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <LangVersion>7.3</LangVersion>
+    <ErrorReport>prompt</ErrorReport>
+    <Prefer32Bit>true</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x64'">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>bin\x64\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <DebugType>full</DebugType>
+    <PlatformTarget>x64</PlatformTarget>
+    <LangVersion>7.3</LangVersion>
+    <ErrorReport>prompt</ErrorReport>
+    <Prefer32Bit>true</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x64'">
+    <OutputPath>bin\x64\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <Optimize>true</Optimize>
+    <DebugType>pdbonly</DebugType>
+    <PlatformTarget>x64</PlatformTarget>
+    <LangVersion>7.3</LangVersion>
+    <ErrorReport>prompt</ErrorReport>
+    <Prefer32Bit>true</Prefer32Bit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Anafrm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Anafrm.Designer.cs">
+      <DependentUpon>Anafrm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="destek_liste.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="destek_liste.Designer.cs">
+      <DependentUpon>destek_liste.cs</DependentUpon>
+    </Compile>
+    <Compile Include="fiyatlistesi.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="fiyatlistesi.Designer.cs">
+      <DependentUpon>fiyatlistesi.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Fatura.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Fatura.Designer.cs">
+      <DependentUpon>Fatura.cs</DependentUpon>
+    </Compile>
+    <Compile Include="hizmetler.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="hizmetler.Designer.cs">
+      <DependentUpon>hizmetler.cs</DependentUpon>
+    </Compile>
+    <Compile Include="musteri_bilgileri.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="musteri_bilgileri.Designer.cs">
+      <DependentUpon>musteri_bilgileri.cs</DependentUpon>
+    </Compile>
+    <Compile Include="sifre.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="sifre.Designer.cs">
+      <DependentUpon>sifre.cs</DependentUpon>
+    </Compile>
+    <Compile Include="siparis.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="siparis.Designer.cs">
+      <DependentUpon>siparis.cs</DependentUpon>
+    </Compile>
+    <Compile Include="solidveritabanıDataSet.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>solidveritabanıDataSet.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="solidveritabanıDataSet1.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>solidveritabanıDataSet1.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="teknik_servis.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="teknik_servis.Designer.cs">
+      <DependentUpon>teknik_servis.cs</DependentUpon>
+    </Compile>
+    <Compile Include="urunler.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="urunler.Designer.cs">
+      <DependentUpon>urunler.cs</DependentUpon>
+    </Compile>
+    <Compile Include="yeni_siparis.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="yeni_siparis.Designer.cs">
+      <DependentUpon>yeni_siparis.cs</DependentUpon>
+    </Compile>
+    <Compile Include="YöneticiGiris.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="YöneticiGiris.Designer.cs">
+      <DependentUpon>YöneticiGiris.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="Anafrm.resx">
+      <DependentUpon>Anafrm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="destek_liste.resx">
+      <DependentUpon>destek_liste.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Fatura.resx">
+      <DependentUpon>Fatura.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="fiyatlistesi.resx">
+      <DependentUpon>fiyatlistesi.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="hizmetler.resx">
+      <DependentUpon>hizmetler.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="musteri_bilgileri.resx">
+      <DependentUpon>musteri_bilgileri.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="sifre.resx">
+      <DependentUpon>sifre.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="siparis.resx">
+      <DependentUpon>siparis.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="teknik_servis.resx">
+      <DependentUpon>teknik_servis.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="urunler.resx">
+      <DependentUpon>urunler.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="yeni_siparis.resx">
+      <DependentUpon>yeni_siparis.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="YöneticiGiris.resx">
+      <DependentUpon>YöneticiGiris.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <None Include="solidveritabanıDataSet.xsc">
+      <DependentUpon>solidveritabanıDataSet.xsd</DependentUpon>
+    </None>
+    <None Include="solidveritabanıDataSet.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>solidveritabanıDataSet.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="solidveritabanıDataSet.xss">
+      <DependentUpon>solidveritabanıDataSet.xsd</DependentUpon>
+    </None>
+    <None Include="solidveritabanıDataSet1.xsc">
+      <DependentUpon>solidveritabanıDataSet1.xsd</DependentUpon>
+    </None>
+    <None Include="solidveritabanıDataSet1.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>solidveritabanıDataSet1.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="solidveritabanıDataSet1.xss">
+      <DependentUpon>solidveritabanıDataSet1.xsd</DependentUpon>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\indir.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\276-2765337_anahtar-clipart-png-download.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\png-transparent-computer-icons-key-key-logo-desktop-wallpaper-skeleton-key.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\png-transparent-computer-icons-key-key-logo-desktop-wallpaper-skeleton-key1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\indir %281%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\indir %282%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\New Project %282%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\New Project %283%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\New Project %284%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\New Project %285%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\New Project %284%291.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\New Project %286%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\New Project %287%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\New Project %281%29 %281%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\New Project %281%29 %282%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\New Project %281%29 %283%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\New Project %281%29 %284%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\New Project %281%29 %285%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\New Project %281%29 %286%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\New Project %288%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\New Project %281%29 %281%29 %281%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\New Project %281%29 %281%29 %282%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\New Project %281%29 %281%29 %283%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\New Project %288%29 %281%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\New Project %281%29 %287%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\vv.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\222.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\hh.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\hh1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\rrr.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\rrr1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\hh2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\New Project %281%29 %287%29 %281%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\fff.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\resim.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\sepete.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\temizle.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\22.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\444.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\rrr2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\borc.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\rrr3.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\fg.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\fff1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\456.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\fff2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\4441.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\hizmet.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\hizmet1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\New Project %2815%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\New Project %2815%291.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\New Project %2815%292.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\hizmet2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\işlem.png" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
